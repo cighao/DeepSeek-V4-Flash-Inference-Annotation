@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local logs and outputs
+*.log
+logs/
+outputs/
+output/
+
+# Model checkpoints and generated weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+ckpts/
+weights/
+models/
+
+# Local extraction metadata
+._____temp/
+.msc
+.mv
